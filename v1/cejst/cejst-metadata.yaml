@@ -1,0 +1,25 @@
+dataset_title: Disadvantaged Communities
+dataset_code: cejst
+dataset_level: 1
+dataset_type: standard
+dataset_category: Social and Demographic Factors
+attributes:
+  pct_disadvantaged:
+    title: Percent Disadvantaged
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: OrRd
+      label: Percent of Population
+    description: percent of population classified as disadvantaged
+    scale: continuous (0-1)
+    units: '-'
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

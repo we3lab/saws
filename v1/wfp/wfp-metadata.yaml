@@ -1,0 +1,157 @@
+dataset_title: Water Footprints of Production
+dataset_code: wfp
+dataset_level: 1
+dataset_type: standard
+dataset_category: Water Use
+attributes:
+  crop_wfp:
+    title: Crop Footprint
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: magma_r
+      label: Blue Water Footprint (m$^3$/year)
+    description: surface and groundwater consumed in annual agricultural production
+    scale: "continuous (\u22650)"
+    units: m3/year
+    applicable_parameters:
+    - crop_type
+  livestock_wfp:
+    title: Livestock Footprint
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: magma_r
+      label: Blue Water Footprint (m$^3$/year)
+    description: surface and groundwater consumed in annual livestock production
+    scale: "continuous (\u22650)"
+    units: m3/year
+    applicable_parameters:
+    - livestock_type
+  cii_wfp:
+    title: Commercial, Industrial, and Institutional Footprint
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: magma_r
+      label: Blue Water Footprint (m$^3$/year)
+    description: surface and groundwater consumed in annual commercial, industrial,
+      and institutional activities
+    scale: "continuous (\u22650)"
+    units: m$^3$/year
+    applicable_parameters:
+    - cii_type
+  thermo_wfp:
+    title: Thermoelectric Footprint
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: magma_r
+      label: Blue Water Footprint (m$^3$/year)
+    description: surface and groundwater consumed in annual thermoelectric cooling
+    scale: "continuous (\u22650)"
+    units: m3/year
+    applicable_parameters:
+    - thermo_type
+  mining_wfp:
+    title: Mining Footprint
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: magma_r
+      label: Blue Water Footprint (m$^3$/year)
+    description: surface and groundwater consumed in annual mining activities
+    scale: "continuous (\u22650)"
+    units: m3/year
+    applicable_parameters:
+    - mining_type
+  dominant_sector:
+    title: Dominant Sector
+    value_type: categorical
+    categories:
+    - Crop
+    - Livestock
+    - CII
+    - Thermoelectric
+    - Mining
+    legend:
+      colormap: tab10
+      label: Dominant Sector
+    description: the sector with the highest water footprint in the region
+    scale: categorical
+    units: '-'
+    applicable_parameters: []
+parameters:
+  crop_type:
+    title: Crop Type
+    type: dropdown
+    opts:
+      all: All Crops
+      berries: Berries
+      cereals: Cereals
+      legumes: Legumes
+      nuts: Nuts
+      oilseeds: Oilseeds
+      silage: Silage
+      treefruits: Tree and Vine Fruits
+      tropfruits: Tropical Fruits
+      vegetables: Vegetables
+      other: Other Crops
+  livestock_type:
+    title: Livestock Type
+    type: dropdown
+    opts:
+      all: All Livestock
+      beefcattle: Beef and Other Cattle
+      chickens: Broilers and Other Chickens
+      dairycows: Dairy Cows
+      goats: Goats
+      hens: Laying Hens
+      pigs: Hogs and Pigs
+      sheep: Sheep and Lambs
+      turkeys: Turkeys
+  cii_type:
+    title: Commercial, Industrial, and Institutional Type
+    type: dropdown
+    opts:
+      all: All CII Activities
+      '11': Agriculture, Forestry, Fishing and Hunting
+      '21': Mining, Quarrying, and Oil and Gas Extraction
+      '22': Utilities
+      '23': Construction
+      '31': Manufacturing
+      '42': Wholesale Trade
+      '44': Retail Trade
+      '48': Transportation and Warehousing
+      '51': Information
+      '52': Finance and Insurance
+      '53': Real Estate and Rental and Leasing
+      '54': Professional, Scientific, and Technical Services
+      '55': Management of Companies and Enterprises
+      '56': Administrative and Support and Waste Management and Remediation Services
+      '61': Educational Services
+      '62': Health Care and Social Assistance
+      '71': Arts, Entertainment, and Recreation
+      '72': Accommodation and Food Services
+      '81': Other Services (except Public Administration)
+      '92': Public Administration
+  thermo_type:
+    title: Cooling Type
+    type: dropdown
+    opts:
+      all: All Cooling Types
+      rc: Recirculating
+      ot: Once-Through
+  mining_type:
+    title: Mining Type
+    type: radio
+    opts:
+      all: All Mining Activities
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

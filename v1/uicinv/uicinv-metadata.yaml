@@ -1,0 +1,41 @@
+dataset_title: UIC Injection Well Inventory
+dataset_code: uicinv
+dataset_level: 1
+dataset_type: fixed
+dataset_category: Water Service Administration and Infrastructure
+attributes:
+  count:
+    title: Count
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: YlGn
+      label: Count
+    description: number of wells (or sites) in state
+    scale: "integer (\u22650)"
+    units: number of wells/sites
+parameters:
+  class:
+    title: Class
+    type: dropdown
+    opts:
+      c1: Class I
+      c2: Class II
+      c3: Class III
+      c4: Class IV
+      c5: Class V
+      c6: Class VI
+      all: All Classes
+  type:
+    title: Subcategory
+    type: radio
+    opts:
+      haz: Hazardous Wells
+      disp: Disposal Wells
+      rec: Recovery Wells
+      sites: Injection Sites
+      other: Other Wells
+      total: Total Wells
+time: {}
+available_resolutions:
+- state

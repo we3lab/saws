@@ -1,0 +1,55 @@
+dataset_title: Aquifer Properties
+dataset_code: aqprop
+dataset_level: 1
+dataset_type: standard
+dataset_category: Geographic and Hydrogeologic Features
+attributes:
+  porosity:
+    title: Porosity
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Blues
+      label: Porosity (%)
+    description: soil porosity
+    scale: continuous (0-1)
+    units: '-'
+  aquifer_thickness:
+    title: Aquifer Thickness
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Blues
+      label: Porosity (%)
+    description: aquifer thickness
+    scale: "continuous (\u22650)"
+    units: m
+  depth_to_water:
+    title: Depth to Groundwater
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Blues
+      label: Depth to Groundwater (m)
+    description: depth to groundwater
+    scale: "continuous (\u22650)"
+    units: m
+  recharge:
+    title: Recharge Rate
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Blues
+      label: Rate (m/year)
+    description: long-term annual averaged recharge rates
+    scale: "continuous (\u22650)"
+    units: m/year
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

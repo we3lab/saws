@@ -1,0 +1,44 @@
+dataset_title: Industrial Electricity Emissions Intensity
+dataset_code: gridco2
+dataset_level: 1
+dataset_type: standard
+dataset_category: Energy and Electricity
+attributes:
+  emissions_intensity:
+    title: Emissions Intensity
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: inferno_r
+      label: Emissions Intensity (MMt CO$_2$/kWh)
+    description: carbon dioxide emissions per unit of electricity consumed by the
+      industrial sector
+    scale: "continuous (\u22650)"
+    units: kg CO$_2$/kWh
+parameters:
+  scenario:
+    title: Scenario
+    type: dropdown
+    opts:
+      lowogs: Low Oil and Gas Supply
+      lowprice: Low Oil Price
+      highprice: High Oil Price
+      lm2025: Low Economic Growth
+      hm2025: High Economic Growth
+      ref2025: Reference case
+      highogs: High Oil and Gas Supply
+      nocaa111: Alternative Electricity
+      lowZTC: Low Zero-Carbon Technology Cost
+      highZTC: High Zero-Carbon Technology Cost
+time:
+  Year: !!python/tuple
+  - 2025
+  - 2040
+  - 1
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

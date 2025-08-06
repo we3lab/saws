@@ -1,0 +1,47 @@
+dataset_title: Drinking Water Quality Standards
+dataset_code: mcl
+dataset_level: 1
+dataset_type: fixed
+dataset_category: Water Rights, Law, and Policy
+attributes:
+  mcl:
+    title: Maximum Contaminant Level
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: cividis
+      label: Concentration (mg/L or pCi/L)
+    description: state determined maximum contaminant level (MCL) for species in drinking
+      water
+    scale: "continuous (\u22650)"
+    units: mg/L or pCi/L
+parameters:
+  species:
+    title: Species
+    type: dropdown
+    opts:
+      ag: Silver (Ag)
+      al: Aluminum (Al)
+      as: Arsenic (As)
+      ba: Barium (Ba)
+      be: Beryllium (Be)
+      cd: Cadmium (Cd)
+      cr: Chromium (Cr)
+      cu: Copper (Cu)
+      f: Fluoride (F)
+      hg: Mercury (Hg)
+      ni: Nickel (Ni)
+      no2: Nitrite (NO2 as N)
+      no3: Nitrate (NO3 as N)
+      pb: Lead (Pb)
+      ra: Radium (Ra226 and Ra228)
+      sb: Antimony (Sb)
+      se: Selenium (Se)
+      so4: Sulfate (SO4)
+      tds: Total Dissolved Solids (TDS)
+      tl: Thallium (Tl)
+      tritium: Tritium (3H)
+      u: Uranium (U)
+time: {}
+available_resolutions:
+- state

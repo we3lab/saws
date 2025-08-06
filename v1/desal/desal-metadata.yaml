@@ -1,0 +1,105 @@
+dataset_title: Municipal Desalination Facilities
+dataset_code: desal
+dataset_level: 1
+dataset_type: overlay
+dataset_category: Water Service Administration and Infrastructure
+attributes:
+  popup_name:
+    include_as_attribute: false
+  year_online:
+    title: Year Online
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Reds
+      label: Year
+    description: year that facility came online
+    scale: discrete (years)
+    units: '-'
+  facility_type:
+    title: Facility Type
+    value_type: categorical
+    categories:
+    - Reverse Osmosis
+    - Brackish Water Reverse Osmosis
+    - Seawater Reverse Osmosis
+    - Electrodialysis
+    - Nanofiltration
+    - Ultrafiltration/Reverse Osmosis
+    - Nanofiltration/Reverse Osmosis
+    - Nanofiltration/Brackish Water Reverse Osmosis
+    - Microfiltration/Reverse Osmosis
+    - Ultrafiltration/Nanofiltration
+    - Microfiltration/Nanofiltration
+    - Electrodialysis Reversal
+    - Electrodialysis Reversal/Microfiltration/Reverse Osmosis/Evap
+    - Microfiltration/Reverse Osmosis/AOP
+    - Reverse Osmosis/Vibratory Sheer Enhanced Process
+    legend:
+      colormap: tab20
+      label: Facility Type
+    description: type of treatment employed at desalination facility
+    scale: categorical
+    units: '-'
+  purpose:
+    title: Purpose
+    value_type: categorical
+    categories:
+    - Drinking Water
+    - Wastewater Treatment
+    - Recharge
+    - Reuse
+    - Water Research Foundation
+    - Advanced Treatment
+    legend:
+      colormap: tab20
+      label: Purpose
+    description: reported purpose for desalination facility
+    scale: categorical
+    units: '-'
+  max_capacity:
+    title: Maximum Capacity
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Blues
+      label: Maximum Capacity (MGD)
+    description: maximum capacity of desalination facility
+    scale: "continuous (\u22650)"
+    units: MGD
+  water_source:
+    title: Water Source
+    value_type: categorical
+    categories:
+    - Groundwater
+    - Surface Water
+    - Surface Water/Groundwater
+    - Ocean Water
+    - Wastewater
+    - Other
+    legend:
+      colormap: tab20
+      label: Water Source
+    description: source of feed water for desalination facility
+    scale: categorical
+    units: '-'
+  concentrate_disposal:
+    title: Concentrate Disposal
+    value_type: categorical
+    categories:
+    - Sewer
+    - Evaporation Pond
+    - Ocean Outfall
+    - Surface Water Discharge
+    - Deep Well Injection
+    - Groundwater Percolation
+    legend:
+      colormap: tab20
+      label: Concentrate Disposal Method
+    description: method of concentrate disposal for desalination facility
+    scale: categorical
+    units: '-'
+parameters: {}
+time: {}
+available_resolutions:
+- point

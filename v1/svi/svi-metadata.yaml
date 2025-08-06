@@ -1,0 +1,35 @@
+dataset_title: Social Vulnerability Index
+dataset_code: svi
+dataset_level: 1
+dataset_type: standard
+dataset_category: Social and Demographic Factors
+attributes:
+  score:
+    title: Score
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: YlGnBu
+      label: Score
+    description: overall sum of SVI series themes
+    scale: "continuous (\u22650)"
+    units: '-'
+  rank:
+    title: Rank
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: YlGnBu
+      label: Rank
+    description: overall percentile ranking of SPL_THEMES
+    scale: continuous (0-1)
+    units: '-'
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

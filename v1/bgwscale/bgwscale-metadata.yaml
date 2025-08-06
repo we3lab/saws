@@ -1,0 +1,86 @@
+dataset_title: Problematic Scalants for Brackish Groundwater Desalination
+dataset_code: bgwscale
+dataset_level: 1
+dataset_type: standard
+dataset_category: Brackish Groundwater
+attributes:
+  scaling_tendency:
+    title: Scaling Tendencies
+    value_type: numeric
+    categories: null
+    legend:
+      colormap: PuOr
+      label: Scaling Tendency
+    description: scaling tendency of species
+    scale: continuous
+    units: '-'
+    applicable_parameters:
+    - water
+    - scalant
+    - recovery
+    - ph
+  problematic_scalants:
+    title: Problematic Scalants
+    value_type: numeric
+    categories: null
+    legend:
+      colormap: cividis_r
+      label: Count
+    description: "number of scalants with scaling tendency \u2265 1"
+    scale: discrete (0-8)
+    units: '-'
+    applicable_parameters:
+    - water
+    - recovery
+    - ph
+parameters:
+  water:
+    title: Water Type
+    type: radio
+    opts:
+      feed: Feed
+      conc: Concentrated
+  scalant:
+    title: Scalant
+    type: dropdown
+    opts:
+      halite: Halite (NaCl)
+      calcite: Calcite (CaCO3)
+      gypsum: Gypsum (CaSO4)
+      anhydrite: Anhydrite (CaSO4)
+      glauberite: Glauberite (Na2Ca(SO4)2)
+      brucite: Brucite (Mg(OH)2)
+      celestite: Celestite (SrSO4)
+      barite: Barite (BaSO4)
+      silica: Silica (SiO2)
+  recovery:
+    title: Recovery
+    type: slider
+    opts:
+      r10: 10%
+      r20: 20%
+      r30: 30%
+      r40: 40%
+      r50: 50%
+      r60: 60%
+      r70: 70%
+      r80: 80%
+      r90: 90%
+  ph:
+    title: pH
+    type: slider
+    opts:
+      ph5o5: 5.5
+      ph6o0: 6.0
+      ph6o5: 6.5
+      ph7o0: 7.0
+      ph7o5: 7.5
+      ph8o0: 8.0
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

@@ -1,0 +1,24 @@
+dataset_title: Coastlines
+dataset_code: coast
+dataset_level: 1
+dataset_type: overlay
+dataset_category: Geographic and Hydrogeologic Features
+attributes:
+  popup_name:
+    title: Coastline Name
+    value_type: categorical
+    categories:
+    - Atlantic
+    - Gulf
+    - Pacific
+    legend:
+      colormap: tab10
+      label: Coastline
+    description: name of coastline
+    scale: '-'
+    units: '-'
+    include_as_attribute : true
+parameters: {}
+time: {}
+available_resolutions:
+- custom

@@ -1,0 +1,26 @@
+dataset_title: Drought Risk Index
+dataset_code: dri
+dataset_level: 1
+dataset_type: standard
+dataset_category: Climate and Water Stress
+attributes:
+  drought_risk:
+    title: Drought Risk
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: YlOrBr
+      label: Drought Risk ($/year)
+    description: Drought Risk Index value based on event likelihood and associated
+      loss
+    scale: "continuous (\u22650)"
+    units: $/year
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

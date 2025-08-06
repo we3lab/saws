@@ -1,0 +1,33 @@
+dataset_title: Snow Water Equivalent
+dataset_code: snoweq
+dataset_level: 1
+dataset_type: standard
+dataset_category: Fresh Surface and Groundwater
+attributes:
+  snow_water_eq:
+    title: Snow Water Equivalent
+    value_type: numeric
+    categories: null
+    legend:
+      colormap: YlGnBu
+      label: Equivalent Depth (mm)
+    description: the amount of liquid water contained within a snowpack
+    scale: "continuous (\u22650)"
+    units: mm
+parameters: {}
+time:
+  Year: !!python/tuple
+  - 2009
+  - 2020
+  - 1
+  Month: !!python/tuple
+  - 1
+  - 12
+  - 1
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

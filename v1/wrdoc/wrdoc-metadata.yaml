@@ -1,0 +1,33 @@
+dataset_title: Water Rights Allocation Doctrines
+dataset_code: wrdoc
+dataset_level: 1
+dataset_type: fixed
+dataset_category: Water Rights, Law, and Policy
+attributes:
+  doc:
+    title: Doctrine
+    value_type: categorical
+    categories:
+    - Riparian
+    - Reasonable Use
+    - Prior Appropriation
+    - Absolute Dominion
+    - Correlative Rights
+    - Restatement of Torts
+    - Hybrid
+    legend:
+      colormap: tab10
+      label: Doctrine
+    description: doctrine used to adjudicate water rights within the state
+    scale: '-'
+    units: '-'
+parameters:
+  water_type:
+    title: Water Type
+    type: radio
+    opts:
+      sw: Surface Water
+      gw: Groundwater
+time: {}
+available_resolutions:
+- state

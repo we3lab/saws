@@ -1,0 +1,54 @@
+dataset_title: Levelized Cost of Brackish Groundwater Desalination
+dataset_code: bgwlcow
+dataset_level: 1
+dataset_type: standard
+dataset_category: Brackish Groundwater
+attributes:
+  lcow:
+    title: Levelized Cost of Water
+    value_type: numeric
+    categories: null
+    legend:
+      colormap: cividis_r
+      label: LCOW ($/m3)
+    description: levelized cost of brackish groundwater desalination per unit volume
+      of treated water
+    scale: "continuous (\u22650)"
+    units: $/m3
+parameters:
+  expense_type:
+    title: Expense Type
+    type: radio
+    opts:
+      total: Total
+      capex: CAPEX
+      opex: OPEX
+  recovery:
+    title: Recovery
+    type: slider
+    opts:
+      r50: 50%
+      r55: 55%
+      r60: 60%
+      r65: 65%
+      r70: 70%
+      r75: 75%
+      r80: 80%
+      r85: 85%
+      r90: 90%
+  electricity_price:
+    title: Electricity Price
+    type: slider
+    opts:
+      e5: 0.05 $/kWh
+      e10: 0.10 $/kWh
+      e15: 0.15 $/kWh
+      e20: 0.20 $/kWh
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

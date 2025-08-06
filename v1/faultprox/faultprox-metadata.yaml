@@ -1,0 +1,25 @@
+dataset_title: Proximity to Fault Line
+dataset_code: faultprox
+dataset_level: 2
+dataset_type: standard
+dataset_category: Geographic and Hydrogeologic Features
+attributes:
+  distance_to_fault:
+    title: Distance
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: bone_r
+      label: Distance (km)
+    description: distance from centroid of geographic unit to nearest fault line
+    scale: "continuous (\u22650)"
+    units: km
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

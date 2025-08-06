@@ -1,0 +1,31 @@
+dataset_title: Water Supply Adoption Readiness Levels
+dataset_code: arl
+dataset_level: 1
+dataset_type: fixed
+dataset_category: Water Rights, Law, and Policy
+attributes:
+  arl:
+    title: Adoption Readiness Level
+    value_type: categorical
+    categories:
+    - 1
+    - 2
+    - 3
+    - 4
+    legend:
+      colormap: RdYlGn
+      label: Level
+    description: level of readiness for adoption of water supply
+    scale: categorical
+    units: '-'
+  popup_description:
+    include_as_attribute: false
+parameters:
+  water_supply:
+    title: Water Supply
+    type: dropdown
+    opts:
+      bgw: Brackish Groundwater
+time: {}
+available_resolutions:
+- state

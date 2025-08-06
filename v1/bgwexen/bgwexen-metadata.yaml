@@ -1,0 +1,25 @@
+dataset_title: Energy Requirements for Brackish Groundwater Extraction
+dataset_code: bgwexen
+dataset_level: 2
+dataset_type: standard
+dataset_category: Brackish Groundwater
+attributes:
+  extraction_energy:
+    title: Extraction Energy
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: YlOrBr
+      label: Energy (kWh/m$^3$)
+    description: energy required to lift water to surface
+    scale: "continuous (\u22650)"
+    units: kWh/m3
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

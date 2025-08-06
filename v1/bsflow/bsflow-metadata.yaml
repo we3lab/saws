@@ -1,0 +1,36 @@
+dataset_title: Baseflow
+dataset_code: bsflow
+dataset_level: 1
+dataset_type: standard
+dataset_category: Fresh Surface and Groundwater
+attributes:
+  baseflow:
+    title: Baseflow
+    value_type: numeric
+    categories: null
+    legend:
+      colormap: YlGnBu
+      label: Baseflow (mm)
+    description: The component of total streamflow that is derived from subsurface
+      sources with generally longer travel times than quickflow. Baseflow sustains
+      streamflow when no immediate precipitation has occurred and is a mixture of
+      water sourced from deep or shallow groundwater and/or soil moisture.
+    scale: "continuous (\u22650)"
+    units: mm
+parameters: {}
+time:
+  Year: !!python/tuple
+  - 2009
+  - 2020
+  - 1
+  Month: !!python/tuple
+  - 1
+  - 12
+  - 1
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

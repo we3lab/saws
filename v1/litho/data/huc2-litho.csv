@@ -1,0 +1,132 @@
+huc2id,rocktype
+01_CT,Metamorphic Rocks
+01_MA,Metamorphic Rocks
+01_ME,Fine Clastic Sediemnts/Rocks
+01_NH,Metamorphic Rocks
+01_NY,Metamorphic Rocks
+01_RI,Felsic Plutonic Igneous Rocks
+01_VT,Metamorphic Rocks
+02_CT,Metamorphic Rocks
+02_DC,Coarse Clastic Sediments/Rocks
+02_DE,Fine Clastic Sediemnts/Rocks
+02_MA,Metamorphic Rocks
+02_MD,Coarse Clastic Sediments/Rocks
+02_NJ,Variable Clastic Sediments/Rocks
+02_NY,Fine Clastic Sediemnts/Rocks
+02_PA,Coarse Clastic Sediments/Rocks
+02_RI,Variable Clastic Sediments/Rocks
+02_VA,Metamorphic Rocks
+02_VT,Metamorphic Rocks
+02_WV,Fine Clastic Sediemnts/Rocks
+03_AL,Coarse Clastic Sediments/Rocks
+03_FL,Coarse Clastic Sediments/Rocks
+03_GA,Coarse Clastic Sediments/Rocks
+03_LA,Fine Clastic Sediemnts/Rocks
+03_MS,Coarse Clastic Sediments/Rocks
+03_NC,Metamorphic Rocks
+03_SC,Coarse Clastic Sediments/Rocks
+03_TN,Carbonate Rocks
+03_VA,Metamorphic Rocks
+04_IL,Carbonate Rocks
+04_IN,Fine Clastic Sediemnts/Rocks
+04_MI,Carbonate Rocks
+04_MN,Fine Clastic Sediemnts/Rocks
+04_NY,Fine Clastic Sediemnts/Rocks
+04_OH,Carbonate Rocks
+04_PA,Fine Clastic Sediemnts/Rocks
+04_VT,Metamorphic Rocks
+04_WI,Carbonate Rocks
+05_IL,Fine Clastic Sediemnts/Rocks
+05_IN,Carbonate Rocks
+05_KY,Carbonate Rocks
+05_MD,Fine Clastic Sediemnts/Rocks
+05_MO,Coarse Clastic Sediments/Rocks
+05_NC,Metamorphic Rocks
+05_NY,Fine Clastic Sediemnts/Rocks
+05_OH,Fine Clastic Sediemnts/Rocks
+05_PA,Coarse Clastic Sediments/Rocks
+05_TN,Carbonate Rocks
+05_VA,Fine Clastic Sediemnts/Rocks
+05_WV,Coarse Clastic Sediments/Rocks
+06_AL,Carbonate Rocks
+06_GA,Metamorphic Rocks
+06_KY,Fine Clastic Sediemnts/Rocks
+06_MS,Coarse Clastic Sediments/Rocks
+06_NC,Metamorphic Rocks
+06_SC,Metamorphic Rocks
+06_TN,Carbonate Rocks
+06_VA,Carbonate Rocks
+06_WV,Coarse Clastic Sediments/Rocks
+07_IA,Carbonate Rocks
+07_IL,Carbonate Rocks
+07_IN,Fine Clastic Sediemnts/Rocks
+07_MI,Metamorphic Rocks
+07_MN,Carbonate Rocks
+07_MO,Carbonate Rocks
+07_ND,Fine Clastic Sediemnts/Rocks
+07_SD,Fine Clastic Sediemnts/Rocks
+07_WI,Carbonate Rocks
+08_AR,Variable Clastic Sediments/Rocks
+08_IL,Coarse Clastic Sediments/Rocks
+08_KY,Fine Clastic Sediemnts/Rocks
+08_LA,Fine Clastic Sediemnts/Rocks
+08_MO,Fine Clastic Sediemnts/Rocks
+08_MS,Fine Clastic Sediemnts/Rocks
+08_TN,Fine Clastic Sediemnts/Rocks
+09_MN,Felsic Plutonic Igneous Rocks
+09_MT,Fine Clastic Sediemnts/Rocks
+09_ND,Fine Clastic Sediemnts/Rocks
+09_SD,Fine Clastic Sediemnts/Rocks
+10_CO,Coarse Clastic Sediments/Rocks
+10_IA,Coarse Clastic Sediments/Rocks
+10_ID,Carbonate Rocks
+10_IL,Fine Clastic Sediemnts/Rocks
+10_KS,Fine Clastic Sediemnts/Rocks
+10_MN,Fine Clastic Sediemnts/Rocks
+10_MO,Carbonate Rocks
+10_MT,Fine Clastic Sediemnts/Rocks
+10_ND,Fine Clastic Sediemnts/Rocks
+10_NE,Fine Clastic Sediemnts/Rocks
+10_SD,Fine Clastic Sediemnts/Rocks
+10_WY,Fine Clastic Sediemnts/Rocks
+11_AR,Coarse Clastic Sediments/Rocks
+11_CO,Coarse Clastic Sediments/Rocks
+11_KS,Fine Clastic Sediemnts/Rocks
+11_LA,Fine Clastic Sediemnts/Rocks
+11_MO,Carbonate Rocks
+11_NM,Variable Clastic Sediments/Rocks
+11_OK,Coarse Clastic Sediments/Rocks
+11_TX,Coarse Clastic Sediments/Rocks
+12_LA,Fine Clastic Sediemnts/Rocks
+12_NM,Variable Clastic Sediments/Rocks
+12_TX,Coarse Clastic Sediments/Rocks
+13_CO,Variable Clastic Sediments/Rocks
+13_NM,Variable Clastic Sediments/Rocks
+13_TX,Carbonate Rocks
+14_AZ,Coarse Clastic Sediments/Rocks
+14_CO,Coarse Clastic Sediments/Rocks
+14_NM,Coarse Clastic Sediments/Rocks
+14_UT,Coarse Clastic Sediments/Rocks
+14_WY,Coarse Clastic Sediments/Rocks
+15_AZ,Coarse Clastic Sediments/Rocks
+15_CA,Variable Clastic Sediments/Rocks
+15_NM,Variable Clastic Sediments/Rocks
+15_NV,Variable Clastic Sediments/Rocks
+15_UT,Coarse Clastic Sediments/Rocks
+16_CA,Mafic Volcanic Igneous Rocks
+16_ID,Carbonate Rocks
+16_NV,Variable Clastic Sediments/Rocks
+16_OR,Coarse Clastic Sediments/Rocks
+16_UT,Variable Clastic Sediments/Rocks
+16_WY,Fine Clastic Sediemnts/Rocks
+17_CA,Metamorphic Rocks
+17_ID,Mafic Volcanic Igneous Rocks
+17_MT,Metamorphic Rocks
+17_NV,Felsic Volcanic Igneous Rocks
+17_OR,Mafic Volcanic Igneous Rocks
+17_UT,Metamorphic Rocks
+17_WA,Variable Clastic Sediments/Rocks
+17_WY,Variable Clastic Sediments/Rocks
+18_CA,Variable Clastic Sediments/Rocks
+18_NV,Variable Clastic Sediments/Rocks
+18_OR,Mafic Volcanic Igneous Rocks

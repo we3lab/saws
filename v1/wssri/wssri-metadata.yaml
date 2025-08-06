@@ -1,0 +1,31 @@
+dataset_title: Water Supply Sustainability Risk Index
+dataset_code: wssri
+dataset_level: 1
+dataset_type: standard
+dataset_category: Climate and Water Stress
+attributes:
+  wssri:
+    title: Water Supply Sustainability Risk Index
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: YlOrBr
+      label: Total Index
+    description: Total Water Supply Sustainability Index
+    scale: continuous (0-5)
+    units: '-'
+parameters:
+  climate_change:
+    title: Climate Change Effects
+    type: radio
+    opts:
+      cc: With Climate Change Effects
+      ncc: No Climate Change Effects
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

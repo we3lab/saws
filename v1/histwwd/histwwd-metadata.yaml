@@ -1,0 +1,120 @@
+dataset_title: Historical Water Withdrawals
+dataset_code: histwwd
+dataset_level: 1
+dataset_type: standard
+dataset_category: Water Use
+attributes:
+  population:
+    title: Population
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: OrRd
+      label: Population (thousands)
+    description: population
+    scale: "continuous (\u22650)"
+    units: thousands of people
+    applicable_parameters:
+    - population_type
+  withdrawals:
+    title: Withdrawals
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: magma_r
+      label: Withdrawals (MGD)
+    description: water withdrawals
+    scale: "continuous (\u22650)"
+    units: MGD
+    applicable_parameters:
+    - sector
+    - water_type
+  irrigated_area:
+    title: Irrigated Area
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: YlGnBu
+      label: Area (thousands of acres)
+    description: area of irrigated land
+    scale: "continuous (\u22650)"
+    units: thousands of acres
+    applicable_parameters:
+    - irrigation_type
+  power:
+    title: Power Generated
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: gist_heat_r
+      label: Power (GWh)
+    description: power generated
+    scale: "continuous (\u22650)"
+    units: GWh
+    applicable_parameters:
+    - cooling_type
+parameters:
+  population_type:
+    title: Population Type
+    type: dropdown
+    opts:
+      do: Served by Domestic Self-Supply
+      ps: Served by Public Supply
+      total: Total
+  sector:
+    title: Sector
+    type: dropdown
+    opts:
+      ps: Public Supply
+      do: Domestic Self-Supply
+      in: Industrial Self-Supply
+      ic: Irrigation (Crop)
+      ig: Irrigation (Golf)
+      ir: Irrigation (Total)
+      li: Livestock
+      aq: Aquaculture
+      mi: Mining
+      po: Thermoelectric (Once Through)
+      pc: Thermoelectric (Closed Loop/Recirculated)
+      pt: Thermoelectric (Total)
+      total: Total
+  water_type:
+    title: Water Type
+    type: dropdown
+    opts:
+      fsw: Fresh Surface Water
+      fgw: Fresh Groundwater
+      ssw: Saline Surface Water
+      sgw: Saline Groundwater
+      tsw: Total Surface Water
+      tgw: Total Groundwater
+      tfw: Total Fresh Water
+      tsa: Total Saline Water
+      rww: Reclaimed Wastewater
+      total: Total
+  irrigation_type:
+    title: Irrigation Type
+    type: dropdown
+    opts:
+      ic: Crop
+      ig: Golf
+      ir: Total
+  cooling_type:
+    title: Cooling Type
+    type: dropdown
+    opts:
+      po: Once Through
+      pc: Closed Loop/Recirculated
+      pt: Total
+time:
+  Year: !!python/tuple
+  - 2000
+  - 2015
+  - 5
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

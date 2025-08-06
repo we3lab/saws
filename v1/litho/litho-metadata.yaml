@@ -1,0 +1,37 @@
+dataset_title: Subsurface Lithology
+dataset_code: litho
+dataset_level: 1
+dataset_type: standard
+dataset_category: Geographic and Hydrogeologic Features
+attributes:
+  rocktype:
+    title: Rock Type
+    value_type: categorical
+    categories:
+    - Carbonate Rocks
+    - Coarse Clastic Sediments/Rocks
+    - Fine Clastic Sediemnts/Rocks
+    - Variable Clastic Sediments/Rocks
+    - Evaporites
+    - Metamorphic Rocks
+    - Mafic Plutonic Igneous Rocks
+    - Felsic Plutonic Igneous Rocks
+    - Mafic Volcanic Igneous Rocks
+    - Felsic Volcanic Igneous Rocks
+    - Water or Ice
+    - No Classification
+    legend:
+      colormap: Spectral
+      label: Rock Type
+    description: generalized lithologic classes (rocktypes)
+    scale: categorical
+    units: '-'
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

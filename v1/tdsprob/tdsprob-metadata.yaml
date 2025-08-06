@@ -1,0 +1,39 @@
+dataset_title: TDS Exceedance Probabilities
+dataset_code: tdsprob
+dataset_level: 1
+dataset_type: standard
+dataset_category: Water Quality and Composition
+attributes:
+  probability:
+    title: Exceedance Probability
+    value_type: numeric
+    categories: null
+    legend:
+      colormap: RdYlBu_r
+      label: Probability
+    description: probability of exceeding TDS concentration at a given depth
+    scale: continuous (0-1)
+    units: '-'
+parameters:
+  tds:
+    title: TDS
+    type: radio
+    opts:
+      tds1k: 1,000 mg/L
+      tds3k: 3,000 mg/L
+      tds10k: 10,000 mg/L
+  depth:
+    title: Depth
+    type: radio
+    opts:
+      depth500: 500 ft
+      depth1500: 1,500 ft
+      depth3000: 3,000 ft
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

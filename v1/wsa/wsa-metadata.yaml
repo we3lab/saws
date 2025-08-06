@@ -1,0 +1,57 @@
+dataset_title: Public Water Service Areas
+dataset_code: wsa
+dataset_level: 1
+dataset_type: overlay
+dataset_category: Water Service Administration and Infrastructure
+attributes:
+  popup_name:
+    include_as_attribute: false
+  system_size:
+    title: System Size
+    value_type: categorical
+    categories:
+    - Very Small
+    - Small
+    - Medium
+    - Large
+    - Very Large
+    legend:
+      colormap: OrRd
+      label: System Size
+    description: size of water service area based on population served
+    scale: categorical
+    units: '-'
+    applicable_parameters: []
+  population:
+    title: Population
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: OrRd
+      label: Number of People
+    description: population
+    scale: "integer (\u22650)"
+    units: number of people
+    applicable_parameters:
+    - pop_type
+  area:
+    title: Area
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: YlGnBu
+      label: Area (km$^2$)
+    description: land area of water service area
+    scale: "continuous (\u22650)"
+    units: sqkm
+    applicable_parameters: []
+parameters:
+  pop_type:
+    title: Population Type
+    type: radio
+    opts:
+      total: Total
+      served: Served
+time: {}
+available_resolutions:
+- custom

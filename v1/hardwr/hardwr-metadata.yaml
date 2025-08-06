@@ -1,0 +1,54 @@
+dataset_title: Western Water Rights Allocations
+dataset_code: hardwr
+dataset_level: 1
+dataset_type: fixed
+dataset_category: Water Rights, Law, and Policy
+attributes:
+  allocation_vol:
+    title: Allocation Volume
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: magma_r
+      label: Volume (AF/year)
+    description: maximum flow of total allocations for water source, beneficial use,
+      and sector type
+    scale: "continuous (\u22650)"
+    units: AF/year
+parameters:
+  source:
+    title: Water Source
+    type: dropdown
+    opts:
+      gw: Groundwater
+      sw: Surface Water
+      uk: Unspecified
+  allocation_use:
+    title: Allocation Beneficial Use
+    type: dropdown
+    opts:
+      ir: Agriculture Irrigation
+      ls: Livestock
+      do: Domestic
+      aq: Aquaculture
+      ci: Commercial/Industrial
+      fl: In-stream Flow
+      ps: Public Supply
+      rc: Aquifer Recharge
+      fi: Fire
+      rec: Recreation
+      rs: Reservoir Storage
+      mi: Mining
+      hp: Hydroelectric
+      ot: Other
+      uk: Unspecified
+  owner_class:
+    title: Owner Classification
+    type: dropdown
+    opts:
+      priv: Private
+      gov: Government
+      natam: Native American
+time: {}
+available_resolutions:
+- state

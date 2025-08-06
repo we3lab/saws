@@ -1,0 +1,35 @@
+dataset_title: Streamflow
+dataset_code: stflow
+dataset_level: 1
+dataset_type: standard
+dataset_category: Fresh Surface and Groundwater
+attributes:
+  streamflow:
+    title: Streamflow
+    value_type: numeric
+    categories: null
+    legend:
+      colormap: YlGnBu
+      label: Streamflow (mm)
+    description: A general term for water flowing in a natural channel of any size,
+      from small headwaters to large rivers. Streamflow is the sum of quickflow and
+      baseflow.
+    scale: "continuous (\u22650)"
+    units: mm
+parameters: {}
+time:
+  Year: !!python/tuple
+  - 2009
+  - 2020
+  - 1
+  Month: !!python/tuple
+  - 1
+  - 12
+  - 1
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

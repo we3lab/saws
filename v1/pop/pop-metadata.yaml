@@ -1,0 +1,38 @@
+dataset_title: Population Projections
+dataset_code: pop
+dataset_level: 1
+dataset_type: standard
+dataset_category: Social and Demographic Factors
+attributes:
+  population:
+    title: Population
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: OrRd
+      label: Population (number of people)
+    description: Total population
+    scale: "continuous (\u22650)"
+    units: number of people
+parameters:
+  ssp:
+    title: Shared Socioeconomic Pathway
+    type: radio
+    opts:
+      ssp1: SSP1
+      ssp2: SSP2
+      ssp3: SSP3
+      ssp4: SSP4
+      ssp5: SSP5
+time:
+  Year: !!python/tuple
+  - 2020
+  - 2100
+  - 5
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

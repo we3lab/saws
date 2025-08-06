@@ -1,0 +1,25 @@
+dataset_title: Major Fault Lines
+dataset_code: fault
+dataset_level: 1
+dataset_type: overlay
+dataset_category: Geographic and Hydrogeologic Features
+attributes:
+  fault_type:
+    title: Fault Type
+    value_type: categorical
+    categories:
+    - Fault
+    - Low Angle Detachment Fault
+    - Normal Fault
+    - Inferred Fault
+    - Thrust Fault
+    legend:
+      colormap: tab10
+      label: Fault Type
+    description: type of fault line
+    scale: '-'
+    units: '-'
+parameters: {}
+time: {}
+available_resolutions:
+- custom

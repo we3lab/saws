@@ -1,0 +1,25 @@
+dataset_title: Depth to Brackish Groundwater
+dataset_code: d2bgw
+dataset_level: 2
+dataset_type: standard
+dataset_category: Brackish Groundwater
+attributes:
+  depth:
+    title: Depth
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Blues
+      label: Depth (ft)
+    description: median probable depth to brackish groundwater
+    scale: continuous (0-3000)
+    units: ft
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

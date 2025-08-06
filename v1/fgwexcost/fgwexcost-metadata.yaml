@@ -1,0 +1,43 @@
+dataset_title: Operational Cost of Fresh Groundwater Extraction
+dataset_code: fgwexcost
+dataset_level: 2
+dataset_type: standard
+dataset_category: Fresh Surface and Groundwater
+attributes:
+  cost:
+    title: Extraction Cost
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: cividis_r
+      label: Cost ($/m3)
+    description: energy cost to lift fresh groundwater to the surface
+    scale: "continuous (\u22650)"
+    units: $/m3
+parameters:
+  scenario:
+    title: Scenario
+    type: dropdown
+    opts:
+      lowogs: Low Oil and Gas Supply
+      lowprice: Low Oil Price
+      highprice: High Oil Price
+      lm2025: Low Economic Growth
+      hm2025: High Economic Growth
+      ref2025: Reference case
+      highogs: High Oil and Gas Supply
+      nocaa111: Alternative Electricity
+      lowZTC: Low Zero-Carbon Technology Cost
+      highZTC: High Zero-Carbon Technology Cost
+time:
+  Year: !!python/tuple
+  - 2025
+  - 2040
+  - 1
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

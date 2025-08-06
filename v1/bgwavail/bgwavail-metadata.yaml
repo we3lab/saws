@@ -1,0 +1,36 @@
+dataset_title: Brackish Groundwater Availability
+dataset_code: bgwavail
+dataset_level: 1
+dataset_type: standard
+dataset_category: Brackish Groundwater
+attributes:
+  volume:
+    title: Volume
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Blues
+      label: Volume (m$^3$)
+    description: estimated total volume of brackish groundwater present in shallowmost
+      aquifers
+    scale: "continuous (\u22650)"
+    units: m3
+parameters:
+  stat:
+    title: Statistic
+    type: dropdown
+    opts:
+      mean: Mean
+      min: Min
+      q1: 25th Percentile
+      q2: Median (50th Percentile)
+      q3: 75th Percentile
+      max: Max
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2

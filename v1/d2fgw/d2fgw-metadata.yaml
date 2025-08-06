@@ -1,0 +1,25 @@
+dataset_title: Depth to Fresh Groundwater
+dataset_code: d2fgw
+dataset_level: 2
+dataset_type: standard
+dataset_category: Fresh Surface and Groundwater
+attributes:
+  depth:
+    title: Depth
+    value_type: numerical
+    categories: null
+    legend:
+      colormap: Blues
+      label: Depth (ft)
+    description: depth to fresh groundwater
+    scale: "continuous (\u22650)"
+    units: ft
+parameters: {}
+time: {}
+available_resolutions:
+- county
+- state
+- huc8
+- huc6
+- huc4
+- huc2
